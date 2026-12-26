@@ -8,7 +8,7 @@ An off-grid solar + IoT agricultural platform built by **Climate Nanos Enterpris
 
 ## Live Links
 - **Live Project:** https://climate-nanos-enterprise.embarko.app/
-- **Company LinkedIn:** 
+- **Company LinkedIn:** https://www.linkedin.com/company/climate-nanos-enterprise/
 - **GitHub:** https://github.com/MAXCOOL-7/smart-solar-agri-hub
 
 ---
